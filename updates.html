@@ -2,137 +2,137 @@
 <html lang="en">
 
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Field & Lab Updates | StrataLogic</title>
-    <link rel="icon" type="image/png" href="images/favicon.png">
-    <!-- Tailwind CSS CDN -->
-    <script src="https://cdn.tailwindcss.com"></script>
-    <script>
-        tailwind.config = {
-            theme: {
-                extend: {
-                    colors: {
-                        brandBg: '#0b0f17',
-                        brandCard: '#131c2e',
-                        brandCardHover: '#1d2a44',
-                        brandPrimary: '#22c55e',
-                        brandAccent: '#f59e0b',
-                        brandText: '#f1f5f9',
-                        brandMuted: '#94a3b8',
-                        brandBorder: '#273548'
-                    }
-                }
-            }
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Field & Lab Updates | StrataLogic</title>
+  <link rel="icon" type="image/png" href="images/favicon.png">
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            brandBg: '#0b0f17',
+            brandCard: '#131c2e',
+            brandCardHover: '#1d2a44',
+            brandPrimary: '#22c55e',
+            brandAccent: '#f59e0b',
+            brandText: '#f1f5f9',
+            brandMuted: '#94a3b8',
+            brandBorder: '#273548'
+          }
         }
-    </script>
-    <link rel="stylesheet" href="style.css">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+      }
+    }
+  </script>
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 </head>
 
 <body class="min-h-screen flex flex-col justify-between antialiased selection:bg-green-500 selection:text-white">
 
-    <!-- Navigation Header -->
-    <header class="sticky top-0 z-50 bg-brandBg/90 backdrop-blur-md border-b border-brandBorder">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
-            <a href="index.html" class="flex items-center gap-3 group">
-                <div
-                    class="w-10 h-10 rounded-xl bg-gradient-to-tr from-green-500 to-emerald-400 p-0.5 flex items-center justify-center transition-transform group-hover:scale-105">
-                    <div class="w-full h-full bg-white rounded-[10px] flex items-center justify-center p-1">
-                        <img src="images/StrataLogic-logo-mini2.png" alt="StrataLogic Logo"
-                            class="w-full h-full object-contain">
-                    </div>
-                </div>
-                <div>
-                    <span class="text-xl font-bold tracking-tight text-white block leading-none">StrataLogic</span>
-                </div>
-            </a>
-
-            <nav class="hidden md:flex items-center gap-8 text-sm font-medium text-brandMuted">
-                <a href="index.html#hero" class="hover:text-green-400 transition-colors">Overview</a>
-                <a href="index.html#products" class="hover:text-green-400 transition-colors">Hardware</a>
-                <a href="updates.html" class="text-green-400 font-semibold">Field Updates</a>
-                <a href="index.html#about" class="hover:text-green-400 transition-colors">About</a>
-            </nav>
-
-            <div class="flex items-center gap-4">
-                <a href="index.html#contact"
-                    class="px-5 py-2.5 rounded-lg bg-gradient-to-r from-green-600 to-emerald-600 text-white font-medium text-sm hover:opacity-90 transition-opacity shadow-lg shadow-green-900/30">
-                    Request Info
-                </a>
-            </div>
-        </div>
-    </header>
-
-    <!-- Main Content -->
-    <main class="flex-grow py-16">
-        <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
-
-            <!-- Page Header -->
-            <div class="mb-12">
-                <div
-                    class="inline-flex items-center gap-2 px-3 py-1 rounded-md bg-green-500/10 text-green-400 text-xs font-semibold mb-4">
-                    Development Log
-                </div>
-                <h1 class="text-3xl sm:text-5xl font-extrabold tracking-tight text-white mb-4">
-                    Periodic Progress Snapshots
-                </h1>
-                <p class="text-brandMuted text-base sm:text-lg max-w-2xl">
-                    Bench telemetry captures, enclosure builds, and field validation milestones across the StrataLogic hardware lineup.
-                </p>
-            </div>
-
-            <!-- Snapshot Entry 1 -->
-            <article class="bg-brandCard border border-brandBorder rounded-2xl p-6 sm:p-8 mb-8">
-                <div class="flex flex-wrap items-center justify-between gap-2 mb-4">
-                    <span class="text-xs font-semibold uppercase tracking-wider text-green-400">
-                        Strata Sentinel • Bench Telemetry
-                    </span>
-                    <time datetime="2026-11-24" class="text-xs text-brandMuted">
-                        November 24, 2026
-                    </time>
-                </div>
-
-                <h2 class="text-2xl font-bold text-white mb-3">
-                    Live Grafana Stream Across Power, Air Quality, Noise &amp; Light Panels
-                </h2>
-                <p class="text-brandMuted text-sm sm:text-base leading-relaxed mb-6">
-                    Captured a multi-panel bench snapshot logging power supply voltage, temperature/humidity, particulate matter
-                    (PM1.0, PM2.5, PM4.0, PM10), VOC/NOx air quality indices, decibel noise levels, and lux light readings[cite: 3].
-                </p>
-
-                <figure class="bg-slate-950/80 border border-brandBorder rounded-xl p-4">
-                    <img src="images/Strata-Sentinel-grafana.png"
-                        alt="Strata Sentinel Grafana telemetry dashboard showing power supply, temperature, humidity, particulate matter, VOC/NOx, noise, and light charts"
-                        class="w-full max-w-2xl mx-auto rounded-lg object-contain">
-                    <figcaption class="text-xs text-brandMuted text-center mt-3">
-                        Grafana dashboard snapshot from November 24, 2026 bench testing.
-                    </figcaption>
-                </figure>
-            </article>
-
-        </div>
-    </main>
-
-    <!-- Footer -->
-    <footer class="bg-slate-950 border-t border-brandBorder/60 py-8">
+  <!-- Navigation Header -->
+  <header class="sticky top-0 z-50 bg-brandBg/90 backdrop-blur-md border-b border-brandBorder">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+      <a href="index.html" class="flex items-center gap-3 group">
         <div
-            class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-brandMuted">
-            <div>
-                © 2026 StrataLogic. All rights reserved.
-            </div>
-            <div class="flex gap-6">
-                <a href="index.html" class="hover:text-white transition-colors">Home</a>
-                <a href="updates.html" class="hover:text-white transition-colors">Field Updates</a>
-                <a href="privacy.html" class="hover:text-white transition-colors">Privacy Policy</a>
-                <a href="terms.html" class="hover:text-white transition-colors">Terms of Service</a>
-                <a href="https://github.com/mckittrick14/StrataLogic.git#readme"
-                    class="hover:text-white transition-colors">Documentation</a>
-            </div>
+          class="w-10 h-10 rounded-xl bg-gradient-to-tr from-green-500 to-emerald-400 p-0.5 flex items-center justify-center transition-transform group-hover:scale-105">
+          <div class="w-full h-full bg-white rounded-[10px] flex items-center justify-center p-1">
+            <img src="images/StrataLogic-logo-mini2.png" alt="StrataLogic Logo" class="w-full h-full object-contain">
+          </div>
         </div>
-    </footer>
+        <div>
+          <span class="text-xl font-bold tracking-tight text-white block leading-none">StrataLogic</span>
+        </div>
+      </a>
+
+      <nav class="hidden md:flex items-center gap-8 text-sm font-medium text-brandMuted">
+        <a href="#hero" class="hover:text-green-400 transition-colors">Overview</a>
+        <a href="#products" class="hover:text-green-400 transition-colors">Hardware</a>
+        <a href="updates.html" class="hover:text-green-400 transition-colors">Field Updates</a>
+        <a href="#about" class="hover:text-green-400 transition-colors">About</a>
+      </nav>
+
+      <div class="flex items-center gap-4">
+        <a href="index.html#contact"
+          class="px-5 py-2.5 rounded-lg bg-gradient-to-r from-green-600 to-emerald-600 text-white font-medium text-sm hover:opacity-90 transition-opacity shadow-lg shadow-green-900/30">
+          Request Info
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Content -->
+  <main class="flex-grow py-16">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+
+      <!-- Page Header -->
+      <div class="mb-12">
+        <div
+          class="inline-flex items-center gap-2 px-3 py-1 rounded-md bg-green-500/10 text-green-400 text-xs font-semibold mb-4">
+          Development Log
+        </div>
+        <h1 class="text-3xl sm:text-5xl font-extrabold tracking-tight text-white mb-4">
+          Periodic Progress Snapshots
+        </h1>
+        <p class="text-brandMuted text-base sm:text-lg max-w-2xl">
+          Bench telemetry captures, enclosure builds, and field validation milestones across the StrataLogic hardware
+          lineup.
+        </p>
+      </div>
+
+      <!-- Snapshot Entry 1 -->
+      <article class="bg-brandCard border border-brandBorder rounded-2xl p-6 sm:p-8 mb-8">
+        <div class="flex flex-wrap items-center justify-between gap-2 mb-4">
+          <span class="text-xs font-semibold uppercase tracking-wider text-green-400">
+            Strata Sentinel • Bench Telemetry
+          </span>
+          <time datetime="2026-11-24" class="text-xs text-brandMuted">
+            November 24, 2026
+          </time>
+        </div>
+
+        <h2 class="text-2xl font-bold text-white mb-3">
+          Live Grafana Stream Across Power, Air Quality, Noise &amp; Light Panels
+        </h2>
+        <p class="text-brandMuted text-sm sm:text-base leading-relaxed mb-6">
+          Captured a multi-panel bench snapshot logging power supply voltage, temperature/humidity, particulate matter
+          (PM1.0, PM2.5, PM4.0, PM10), VOC/NOx air quality indices, decibel noise levels, and lux light readings[cite:
+          3].
+        </p>
+
+        <figure class="bg-slate-950/80 border border-brandBorder rounded-xl p-4">
+          <img src="images/Strata-Sentinel-grafana.png"
+            alt="Strata Sentinel Grafana telemetry dashboard showing power supply, temperature, humidity, particulate matter, VOC/NOx, noise, and light charts"
+            class="w-full max-w-2xl mx-auto rounded-lg object-contain">
+          <figcaption class="text-xs text-brandMuted text-center mt-3">
+            Grafana dashboard snapshot from November 24, 2026 bench testing.
+          </figcaption>
+        </figure>
+      </article>
+
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer class="bg-slate-950 border-t border-brandBorder/60 py-8">
+    <div
+      class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-brandMuted">
+      <div>
+        © 2026 StrataLogic. All rights reserved.
+      </div>
+      <div class="flex gap-6">
+        <a href="updates.html" class="hover:text-white transition-colors">Field Updates</a>
+        <a href="privacy.html" class="hover:text-white transition-colors">Privacy Policy</a>
+        <a href="terms.html" class="hover:text-white transition-colors">Terms of Service</a>
+        <a href="https://github.com/mckittrick14/StrataLogic.git#readme"
+          class="hover:text-white transition-colors">Documentation</a>
+      </div>
+    </div>
+  </footer>
 
 </body>
 
